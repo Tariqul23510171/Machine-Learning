@@ -1,0 +1,14 @@
+# Operating-system and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local credentials and temporary files
+.env
+.env.*
+!.env.example
+*.tmp
+*.swp
+~$*
